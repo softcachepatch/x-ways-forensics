@@ -123,3 +123,4 @@ The case file can be shared on a network location, but concurrent writes to a si
 X Ways Forensics is a trademark of X-Ways Software Technology AG. Windows is a trademark of Microsoft Corporation. Feature names and menu paths follow the current release and may differ in older versions.
 
 <!-- m:33fc8d1510 -->
+
